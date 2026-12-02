@@ -1,23 +1,23 @@
 {
-  "title": "Species Identification of Sea Turtles in Thailand Using DNA Barcoding Coupled With High-Resolution Melting (Bar-HRM) Analysis.",
-  "authors": "Anocha Poommouang, Kittisak Santisuk, Kongkiat Kittiwatanawong, Patcharaporn Kaewmong, Chaleamchat Somgird, Korakot Nganvongpanit, Kittisak Buddhachat",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42865668/",
-  "date": "2026-11-01",
-  "summary": "Scientists developed a fast and accurate method to identify which species of sea turtle a specimen belongs to by analyzing their DNA, rather than relying on physical features that might be unclear if the specimen is damaged or incomplete. They tested this method on five sea turtle species found in Thailand and achieved perfect identification accuracy.",
+  "title": "Doxapram increases respiratory rate, heart rate, and blood lactate concentration in juvenile green sea turtles (Chelonia mydas).",
+  "authors": "Michelle R Greenfield-Feig, Ashlyn C Heniff, Julie A Balko, Craig A Harms",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42906609/",
+  "date": "2026-12-02",
+  "summary": "Researchers tested a drug called doxapram on young green sea turtles to see if it could help them breathe and have faster heart rates. The drug worked - it made the turtles breathe 2-4 times faster and their hearts beat about 10 beats per minute faster - but it also caused their muscles to produce more lactate (a substance that builds up during stress), which lasted for at least an hour.",
   "key_points": [
-    "The method combines DNA barcoding with high-resolution melting analysis, which detects tiny differences in how DNA breaks apart when heated",
-    "Two specific DNA markers (TurtleDloop2 and TurtleCytb2(R1) primers) could perfectly distinguish between all five sea turtle species with 100% accuracy in blind testing",
-    "The technique requires only tiny amounts of DNA (as little as 0.001 nanograms) and could work on damaged or degraded specimens"
+    "Doxapram successfully increased breathing rate for up to 30 minutes and heart rate for at least 60 minutes in juvenile sea turtles",
+    "The drug caused blood lactate levels to rise significantly, suggesting the turtles' bodies were working harder and using more energy",
+    "Researchers aren't yet sure if the increased breathing actually helps turtles get more oxygen, so doctors need to be careful about using this drug"
   ],
-  "why_it_matters": "Accurately identifying sea turtle species is crucial for conservation efforts and protecting endangered populations, and this method provides researchers with a reliable tool that works faster and on more specimen types than traditional identification methods.",
+  "why_it_matters": "This research helps veterinarians who care for sick or injured sea turtles decide whether doxapram is a safe tool to use as a respiratory stimulant during treatment or rehabilitation.",
   "ms": {
-    "title": "Pengecaman Spesies Penyu di Thailand Menggunakan Kod Bar DNA Digabungkan dengan Analisis Peleburan Resolusi Tinggi (Bar-HRM).",
-    "summary": "Saintis membangunkan kaedah yang pantas dan tepat untuk mengenal pasti spesies penyu sesuatu spesimen dengan menganalisis DNA-nya, dan bukannya bergantung pada ciri fizikal yang mungkin tidak jelas jika spesimen itu rosak atau tidak lengkap. Mereka menguji kaedah ini pada lima spesies penyu yang terdapat di Thailand dan mencapai ketepatan pengecaman yang sempurna.",
+    "title": "Doxapram meningkatkan kadar pernafasan, kadar denyutan jantung dan kepekatan laktat darah pada penyu agar muda (Chelonia mydas).",
+    "summary": "Para penyelidik menguji sejenis ubat bernama doxapram pada penyu agar muda untuk melihat sama ada ia dapat membantu penyu bernafas dan mempunyai denyutan jantung yang lebih laju. Ubat itu berkesan - ia membuatkan penyu bernafas 2-4 kali lebih laju dan jantung mereka berdenyut kira-kira 10 denyutan seminit lebih laju - tetapi ia juga menyebabkan otot mereka menghasilkan lebih banyak laktat (bahan yang terkumpul semasa tekanan), yang bertahan sekurang-kurangnya satu jam.",
     "key_points": [
-      "Kaedah ini menggabungkan kod bar DNA dengan analisis peleburan resolusi tinggi, yang mengesan perbezaan kecil dalam cara DNA terurai apabila dipanaskan",
-      "Dua penanda DNA khusus (primer TurtleDloop2 dan TurtleCytb2(R1)) dapat membezakan kesemua lima spesies penyu dengan sempurna, iaitu dengan ketepatan 100% dalam ujian buta",
-      "Teknik ini hanya memerlukan jumlah DNA yang sangat kecil (serendah 0.001 nanogram) dan boleh digunakan pada spesimen yang rosak atau terurai"
+      "Doxapram berjaya meningkatkan kadar pernafasan sehingga 30 minit dan kadar denyutan jantung selama sekurang-kurangnya 60 minit pada penyu muda",
+      "Ubat itu menyebabkan paras laktat darah meningkat dengan ketara, menunjukkan bahawa badan penyu bekerja lebih keras dan menggunakan lebih banyak tenaga",
+      "Para penyelidik masih belum pasti sama ada pernafasan yang meningkat itu benar-benar membantu penyu mendapat lebih banyak oksigen, jadi doktor perlu berhati-hati dalam menggunakan ubat ini"
     ],
-    "why_it_matters": "Mengenal pasti spesies penyu dengan tepat adalah penting untuk usaha pemuliharaan dan perlindungan populasi yang terancam, dan kaedah ini memberi penyelidik alat yang boleh dipercayai, lebih pantas dan sesuai digunakan pada lebih banyak jenis spesimen berbanding kaedah pengecaman tradisional."
+    "why_it_matters": "Penyelidikan ini membantu doktor haiwan yang merawat penyu yang sakit atau cedera untuk memutuskan sama ada doxapram ialah alat yang selamat untuk digunakan sebagai perangsang pernafasan semasa rawatan atau pemulihan."
   }
 }
